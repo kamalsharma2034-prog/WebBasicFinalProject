@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a class="logo" href="index.html">Portfolio</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="team.html">Team</a>
+        <a href="skills.html">Skills</a>
+        <a href="gallery.html">Projects</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="section-title">Contact</p>
+        <h1>Get in touch</h1>
+        <p>
+          Use this form to send us a message, ask about our work, or share feedback
+          on our semester project.
+        </p>
+        <div class="section-links">
+          <a href="#contact-form" class="btn">Send a Message</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact-form" class="page-section">
+      <p class="section-title">Contact</p>
+      <h2 class="section-heading">Send us a message</h2>
+      <div class="section-split">
+        <div class="form-panel">
+          <form class="form-grid" action="#" method="post">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="your@email.com" required />
+            </label>
+            <label>
+              Message
+              <textarea name="message" placeholder="Tell us about your project..." required></textarea>
+            </label>
+            <button class="btn" type="submit">Send Message</button>
+            <p class="form-note">UI prototype — styled with pure CSS.</p>
+          </form>
+        </div>
+        <div class="card feature-card">
+          <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg></div>
+          <h4>Project Details</h4>
+          <p>
+            This contact form completes the project requirements and demonstrates
+            form input styling — all in HTML and CSS.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">HTML5 &amp; CSS3 &middot; Semester Final Project</div>
+  </footer>
+</body>
+</html>

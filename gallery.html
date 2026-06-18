@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a class="logo" href="index.html">Portfolio</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="team.html">Team</a>
+        <a href="skills.html">Skills</a>
+        <a class="active" href="gallery.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="section-title">Projects</p>
+        <h1>Websites we built</h1>
+        <p>
+          Each card shows a real website project we designed and built using
+          HTML, CSS, Flexbox, Grid, and responsive techniques.
+        </p>
+        <div class="section-links">
+          <a href="#gallery" class="btn">Browse All</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="page-section">
+      <p class="section-title">Featured</p>
+      <h2 class="section-heading">Our projects</h2>
+      <div class="gallery-grid">
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/ecommerce/400/250" alt="E-Commerce Website" loading="lazy" />
+          <div><h3>ShopHub E-Commerce</h3><p>Fully responsive online store with product grid, cart UI, and checkout layout.</p></div>
+        </article>
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/blog/400/250" alt="Blog Platform" loading="lazy" />
+          <div><h3>DevBlog Platform</h3><p>Minimal blog with article cards, category filters, and a clean reading layout.</p></div>
+        </article>
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/dashboard/400/250" alt="Dashboard UI" loading="lazy" />
+          <div><h3>Analytics Dashboard</h3><p>Data dashboard with stat cards, charts area, and sidebar navigation.</p></div>
+        </article>
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/landing/400/250" alt="Landing Page" loading="lazy" />
+          <div><h3>Startup Landing Page</h3><p>Modern landing page with hero, features section, testimonials, and CTA.</p></div>
+        </article>
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/portfolio/400/250" alt="Portfolio Site" loading="lazy" />
+          <div><h3>Photographer Portfolio</h3><p>Visual portfolio with masonry gallery, lightbox preview, and contact form.</p></div>
+        </article>
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/restaurant/400/250" alt="Restaurant Website" loading="lazy" />
+          <div><h3>Bistro Restaurant</h3><p>Restaurant site with menu cards, reservation form, and location map embed.</p></div>
+        </article>
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/social/400/250" alt="Social Media App" loading="lazy" />
+          <div><h3>Social Connect</h3><p>Social media dashboard with profile cards, feed layout, and notification badges.</p></div>
+        </article>
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/weather/400/250" alt="Weather App" loading="lazy" />
+          <div><h3>Weather Forecast</h3><p>Weather app with 7-day forecast, location search, and animated condition icons.</p></div>
+        </article>
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/taskapp/400/250" alt="Task Manager" loading="lazy" />
+          <div><h3>TaskFlow Manager</h3><p>Kanban-style task board with drag columns, priority tags, and progress tracking.</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">HTML5 &amp; CSS3 &middot; Semester Final Project</div>
+  </footer>
+</body>
+</html>

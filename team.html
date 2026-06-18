@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a class="logo" href="index.html">Portfolio</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a class="active" href="team.html">Team</a>
+        <a href="skills.html">Skills</a>
+        <a href="gallery.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="section-title">Our Team</p>
+        <h1>Two students, one goal</h1>
+        <p>
+          We are Kamal Sharma and Sudip Shrestha. Together we built this portfolio
+          using only HTML and CSS to showcase what we learned this semester.
+        </p>
+        <div class="section-links">
+          <a href="#members" class="btn">Meet Us</a>
+          <a href="#mission" class="btn-outline">Our Mission</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-icon">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="members" class="page-section">
+      <p class="section-title">Members</p>
+      <h2 class="section-heading">Meet the team</h2>
+      <div class="team-members">
+        <article class="card member-card">
+          <img src="images/Kamal.png" alt="Kamal Sharma" class="member-img" loading="lazy" />
+          <h3>Kamal Sharma</h3>
+          <small>Front-end collaborator</small>
+          <p>
+            Focused on page layout, responsive design, and clean navigation.
+            Brought structure and visual consistency to the project.
+          </p>
+        </article>
+        <article class="card member-card">
+          <img src="images/sudeep.png" alt="Sudip Shrestha" class="member-img" loading="lazy" />
+          <h3>Sudip Shrestha</h3>
+          <small>Design &amp; content lead</small>
+          <p>
+            Developed the site theme, content flow, and layout. Ensured every page
+            remained readable and accessible on all screen sizes.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="mission" class="page-section">
+      <p class="section-title">Mission</p>
+      <h2 class="section-heading">What we set out to build</h2>
+      <p>
+        A fully responsive website using only HTML and CSS. Includes navigation,
+        internal page links, a gallery, skills showcase, and a contact form UI.
+      </p>
+      <div class="feature-row">
+        <article class="card feature-card">
+          <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div>
+          <h4>Responsive</h4>
+          <p>Adapts to desktop, tablet, and mobile through CSS Grid and media queries.</p>
+        </article>
+        <article class="card feature-card">
+          <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
+          <h4>Consistent</h4>
+          <p>All pages share the same palette, typography, and spacing for a unified experience.</p>
+        </article>
+        <article class="card feature-card">
+          <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+          <h4>Pure CSS</h4>
+          <p>Everything — layout, navigation, forms — is achieved with CSS alone.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">HTML5 &amp; CSS3 &middot; Semester Final Project</div>
+  </footer>
+</body>
+</html>
